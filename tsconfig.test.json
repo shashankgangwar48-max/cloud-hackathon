@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": ".test-dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": false
+  },
+  "include": [
+    "src/config/cloudwise.config.ts",
+    "src/lib/types.ts",
+    "src/lib/recommender.ts",
+    "src/lib/estimator.ts",
+    "tests/estimator.test.ts"
+  ]
+}
