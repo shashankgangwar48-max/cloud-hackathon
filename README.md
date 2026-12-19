@@ -176,7 +176,7 @@ curl -X POST http://localhost:3000/api/estimate \
 
 - **Live Demo (Frontend):** `https://<your-vercel-app>.vercel.app` *(update after deploying)*
 - **Health Endpoint:** `https://<your-vercel-app>.vercel.app/health` *(update after deploying)*
-- **GitHub Repository:** `https://github.com/<your-username>/cloudwise` *(update after pushing)*
+- **GitHub Repository:** `https://github.com/shashankgangwar48-max/cloud-hackathon`
 - **Demo Video (2–3 min):** `<unlisted YouTube or Google Drive link>` *(update after recording)*
 
 ---
