@@ -5,7 +5,7 @@
 - **Project name:** CloudWise
 - **Student name:** Shashank Gangwar
 - **University roll number:** `2500320101055`
-- **Section:** `CSE 3`
+- **Section:** `CSE 31`
 - **Problem chosen:** Problem 2 — CloudWise (A service-model and cost advisor)
 - **Summary (≤ 15 words):** Recommends cloud models, compares ABES Cloud costs, and simulates 24-hour elastic scaling with PDF reports.
 
