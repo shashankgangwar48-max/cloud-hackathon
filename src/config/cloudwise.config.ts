@@ -9,7 +9,7 @@ export const HACKATHON_META = {
   problemName: 'CloudWise',
   course: 'Fundamental Cloud Computing (25VA302)',
   institution: 'ABES Engineering College, Ghaziabad',
-  defaultRollNo: process.env.ROLL_NO || 'YOUR_ROLL_NO',
+  defaultRollNo: process.env.ROLL_NO || '2500320101055',
 } as const;
 
 export const SYSTEM_PARAMETERS = {

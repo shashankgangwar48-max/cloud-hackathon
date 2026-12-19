@@ -3,9 +3,9 @@
 ## 1. Project Overview
 
 - **Project name:** CloudWise
-- **Student name:** `YOUR_FULL_NAME` *(replace before submitting)*
-- **University roll number:** `YOUR_ROLL_NO` *(replace before submitting)*
-- **Section:** `YOUR_SECTION` *(CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS)*
+- **Student name:** Shashank Gangwar
+- **University roll number:** `2500320101055`
+- **Section:** `CSE 3`
 - **Problem chosen:** Problem 2 — CloudWise (A service-model and cost advisor)
 - **Summary (≤ 15 words):** Recommends cloud models, compares ABES Cloud costs, and simulates 24-hour elastic scaling with PDF reports.
 
