@@ -46,9 +46,9 @@ All system parameters and ABES Cloud rate card values live in one single config 
 
 ## 3. Technical Architecture
 
-![CloudWise Architecture Diagram](docs/architecture.svg)
+![CloudWise Architecture Diagram](docs/architecture.png)
 
-*(An exportable PNG copy is also included in `docs/` if present for upload to the submission form.)*
+*(Vector source: [`docs/architecture.svg`](docs/architecture.svg).)*
 
 | Layer | Platform | Service Model | Why Chosen |
 |---|---|---|---|
